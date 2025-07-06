@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "val",
+						"type": "uint256"
+					}
+				],
+				"name": "add_value",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "read_value",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/FunctionTjAssignment.sol": "FunctionTask"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/FunctionTjAssignment.sol": {
+			"keccak256": "0x1aaef9eeb533a5c4fc3f554b2196b77aca717b442320a876cf3ba2aa8c3a8712",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://d90ee1c5fed54ee934635d0eea456ba301f542876a53b4053d8e0b03ca21fef5",
+				"dweb:/ipfs/QmcTE4mwkM42YpUJLQeT2oZjaBuobPE31vmYoEGR2x4KCT"
+			]
+		}
+	},
+	"version": 1
+}

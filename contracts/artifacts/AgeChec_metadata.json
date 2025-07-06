@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "summation",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testing_loops",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Agechecker.sol": "AgeChec"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Agechecker.sol": {
+			"keccak256": "0x0d5d5d72af3e0f9ad1ddc91395859af1030bdd63d8f451fcdb7d5f2b26cfcdfc",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://a9516aba5bfd591037457a2fdc0e3c89c65c74d61158b72b90f9bce270846ee3",
+				"dweb:/ipfs/QmUdH7r56Kyuo8RV4amJKVPYyUeKYeKxkW56HwtHoFUnCT"
+			]
+		}
+	},
+	"version": 1
+}

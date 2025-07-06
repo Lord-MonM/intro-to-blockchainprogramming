@@ -1,0 +1,77 @@
+{
+	"compiler": {
+		"version": "0.8.2+commit.661d1103"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "restrictOwner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "withdraw",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/TestModifiers.sol": "TestModifiers"
+		},
+		"evmVersion": "istanbul",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/TestModifiers.sol": {
+			"keccak256": "0x3adbad37ca2f3219d9da2718ffa4e30c31601bed7364eada967f939bc5979a1b",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://07900ffd5549feb32c18d2a217d867065f24354cb8b5e898e775e92f243a3013",
+				"dweb:/ipfs/QmSVNSb85QYpskxECxNgKKHBKTwf6wYcGqvp6JfW5rn2cq"
+			]
+		}
+	},
+	"version": 1
+}

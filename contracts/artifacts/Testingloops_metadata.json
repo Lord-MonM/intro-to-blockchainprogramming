@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "summation",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testing_loops",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Testingloops.sol": "Testingloops"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Testingloops.sol": {
+			"keccak256": "0x1ba8c0fbf1e8b9aa1d4624329bbf6be85ba7a2f9cb46c0e61fa85aa450fbda9f",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://0daa6208682a464a82f18ef8dacec7feb58089558f00d49655a4cdbcabd15e7a",
+				"dweb:/ipfs/QmW7wbaxCgsEMnqW8A6JcLARYJK9VPvKSEAzwezoz73CTN"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/ArrayStrings.sol": "ArraySt"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/ArrayStrings.sol": {
+			"keccak256": "0xe1cc1c19be946c7b2375e8403c111772a902dff9cffa44ec0b478457b1160647",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://977f7dd3195a73a6b58d94f051009f2cef8a925ee4c67d04c0b001124b38b6a4",
+				"dweb:/ipfs/QmUQv7P32a6fKtpaENsStC7kfc29kNaH86VBYrnPLPLzgR"
+			]
+		}
+	},
+	"version": 1
+}
