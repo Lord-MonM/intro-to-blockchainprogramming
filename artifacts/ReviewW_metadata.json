@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/ReviewWorks.sol": "ReviewW"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/ReviewWorks.sol": {
+			"keccak256": "0xf22b8acf557987ac99b2eea5d084b9f6c7cdc1826f8c8ec4965f3326e59c2add",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://3ba8293091919be7ea9806516625ab3181eb336473f69999b92bebaf04f0dd18",
+				"dweb:/ipfs/QmXm1DFNK3oTFw9HNpzXFVB9pQx73enXonk1bh6neRQ1Pj"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.8.2+commit.661d1103"
+		"version": "0.8.30+commit.73712a01"
 	},
 	"language": "Solidity",
 	"output": {
@@ -18,9 +18,9 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"contracts/VotingSystem.sol": "Name"
+			"contracts/ReviewWorks.sol": "Name"
 		},
-		"evmVersion": "istanbul",
+		"evmVersion": "prague",
 		"libraries": {},
 		"metadata": {
 			"bytecodeHash": "ipfs"
@@ -32,7 +32,7 @@
 		"remappings": []
 	},
 	"sources": {
-		"contracts/VotingSystem.sol": {
+		"contracts/ReviewWorks.sol": {
 			"keccak256": "0x9f8435973486510c130a5d48d0704ee2c4ff943ee5c9f22fc001f4d09aed497c",
 			"license": "GPL-3.0",
 			"urls": [
