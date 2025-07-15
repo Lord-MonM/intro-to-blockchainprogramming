@@ -7,6 +7,7 @@ contract VotingSystem {
     string public  message;
     struct Voter{
         string name;
+        uint age;
         bool vote;
         bool hasVoted;
     }
@@ -21,7 +22,12 @@ contract VotingSystem {
 
     mapping(address => Voter) private  voter_details;
     mapping(string => Candidate) private  candidate_details;
-    
+
+  // Uses modifier to check age
+    modifier AgeCheck(address addr){
+        require(voter_details[addr].age > 18, "You are not eligible! try again in few years");
+        _;
+    }
     
 
 //	Uses a modifier to restrict voting to registered users.
@@ -34,19 +40,19 @@ contract VotingSystem {
     event DeclareWinner(string indexed c_name, string message);
 
 	// Emits event CastVote when a vote is cast.
-    function registerVoter(string memory _name, bool _vote) public ToRegister(msg.sender) returns (string memory)  {
+    function registerVoter(string memory _name, uint256 _age, bool _vote) public AgeCheck(msg.sender) ToRegister(msg.sender) returns (string memory)  {
         string memory val;
         if(_vote == true){
-            val = "yes";
-            
-            candidate_details[_name].votes.push(val);
+        val = "yes";
+        
+        candidate_details[_name].votes.push(val);
         }
         if(_vote == false){
             val = "no";
             
             candidate_details[_name].votes.push(val);
         }
-        voter_details[msg.sender].hasVoted = true;
+        voter_details[msg.sender] = Voter(_name, _age, _vote, voter_details[msg.sender].hasVoted = true);
          emit CastVote(msg.sender, _vote);
         return val;
     }

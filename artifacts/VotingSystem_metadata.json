@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.8.30+commit.73712a01"
+		"version": "0.8.2+commit.661d1103"
 	},
 	"language": "Solidity",
 	"output": {
@@ -83,6 +83,11 @@
 						"type": "string"
 					},
 					{
+						"internalType": "uint256",
+						"name": "_age",
+						"type": "uint256"
+					},
+					{
 						"internalType": "bool",
 						"name": "_vote",
 						"type": "bool"
@@ -115,7 +120,7 @@
 		"compilationTarget": {
 			"contracts/VotingSystem.sol": "VotingSystem"
 		},
-		"evmVersion": "prague",
+		"evmVersion": "istanbul",
 		"libraries": {},
 		"metadata": {
 			"bytecodeHash": "ipfs"
@@ -128,11 +133,11 @@
 	},
 	"sources": {
 		"contracts/VotingSystem.sol": {
-			"keccak256": "0xe646b4516e7e1524faf5202b817b5623e8c67fe6ed01ee65b8ef85944e2464b1",
+			"keccak256": "0xfbb590a86843160988272075d7d524c97447c4ad3884d820f84e3ff683f9467b",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://9e725f6290321ad45ea2b96beac1eb1db0ed6f4e873fa2e45dee6afe6b01d625",
-				"dweb:/ipfs/QmZR4kCVRfdeQkfFxtiHPYtxNDPuk1L5jJcjz73HoDQJ11"
+				"bzz-raw://1298b758250885c03d118cfa1fdfa335c05d88822aa572e7b64ae74db8d2f24a",
+				"dweb:/ipfs/QmQXQvPhKBR1D7Juyh3G18kjEYccHcehTxzpBmGUfrW864"
 			]
 		}
 	},
