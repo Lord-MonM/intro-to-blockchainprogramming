@@ -2,7 +2,7 @@
 
 pragma solidity >=0.8.2 <0.9.0;
 
-contract VendingMachine{
+contract MyVendingMachine{
     constructor(){
         owner = msg.sender;
     }
@@ -36,11 +36,6 @@ contract VendingMachine{
     //views snacks in machine
     function viewSnacks() public view returns(string[] memory) {
         return snacks;
-    }
-
-    //get latest snack from snack structure-not in use
-    function getSnack() private  view returns(string memory, uint, uint) {
-        return (snack.name, snack.price,snack.quantity);
     }
 
     //edit snack in vending machine

@@ -1,28 +1,72 @@
 {
 	"compiler": {
-		"version": "0.8.30+commit.73712a01"
+		"version": "0.8.2+commit.661d1103"
 	},
 	"language": "Solidity",
 	"output": {
 		"abi": [
 			{
 				"inputs": [],
-				"name": "getStudent",
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_name",
+						"type": "string"
+					}
+				],
+				"name": "buy_snack",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_name",
+						"type": "string"
+					}
+				],
+				"name": "deleteSnack",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_name",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_price",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_quantity",
+						"type": "uint256"
+					}
+				],
+				"name": "editSnack",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "message",
 				"outputs": [
 					{
 						"internalType": "string",
 						"name": "",
 						"type": "string"
-					},
-					{
-						"internalType": "uint256",
-						"name": "",
-						"type": "uint256"
-					},
-					{
-						"internalType": "bool",
-						"name": "",
-						"type": "bool"
 					}
 				],
 				"stateMutability": "view",
@@ -37,61 +81,18 @@
 					},
 					{
 						"internalType": "uint256",
-						"name": "_age",
+						"name": "_price",
 						"type": "uint256"
-					},
-					{
-						"internalType": "string",
-						"name": "dept",
-						"type": "string"
-					},
-					{
-						"internalType": "string",
-						"name": "reg_number",
-						"type": "string"
-					},
-					{
-						"internalType": "bool",
-						"name": "_active",
-						"type": "bool"
-					}
-				],
-				"name": "set_student",
-				"outputs": [],
-				"stateMutability": "nonpayable",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "student",
-				"outputs": [
-					{
-						"internalType": "string",
-						"name": "name",
-						"type": "string"
 					},
 					{
 						"internalType": "uint256",
-						"name": "age",
+						"name": "_quantity",
 						"type": "uint256"
-					},
-					{
-						"internalType": "string",
-						"name": "dept",
-						"type": "string"
-					},
-					{
-						"internalType": "string",
-						"name": "reg_number",
-						"type": "string"
-					},
-					{
-						"internalType": "bool",
-						"name": "active",
-						"type": "bool"
 					}
 				],
-				"stateMutability": "view",
+				"name": "set_snacks",
+				"outputs": [],
+				"stateMutability": "nonpayable",
 				"type": "function"
 			},
 			{
@@ -102,7 +103,7 @@
 						"type": "string"
 					}
 				],
-				"name": "student_record",
+				"name": "snack_record",
 				"outputs": [
 					{
 						"internalType": "string",
@@ -111,23 +112,26 @@
 					},
 					{
 						"internalType": "uint256",
-						"name": "age",
+						"name": "price",
 						"type": "uint256"
 					},
 					{
-						"internalType": "string",
-						"name": "dept",
-						"type": "string"
-					},
+						"internalType": "uint256",
+						"name": "quantity",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "viewSnacks",
+				"outputs": [
 					{
-						"internalType": "string",
-						"name": "reg_number",
-						"type": "string"
-					},
-					{
-						"internalType": "bool",
-						"name": "active",
-						"type": "bool"
+						"internalType": "string[]",
+						"name": "",
+						"type": "string[]"
 					}
 				],
 				"stateMutability": "view",
@@ -147,9 +151,9 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"contracts/MyStructs.sol": "My"
+			"contracts/MyPiggyBank.sol": "My"
 		},
-		"evmVersion": "prague",
+		"evmVersion": "istanbul",
 		"libraries": {},
 		"metadata": {
 			"bytecodeHash": "ipfs"
@@ -161,12 +165,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"contracts/MyStructs.sol": {
-			"keccak256": "0xe184c1b0dadf0fd606a1c01e6c9fa35b7f47bb8d02876295390c7f8c45ec5059",
+		"contracts/MyPiggyBank.sol": {
+			"keccak256": "0x29c41a7e3a2c4156f910c492f523d1fdc119ca6f92001632db453fbf77cf0b3b",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://3e482e7e210051a1cebd30bfbb980faff6349bec0923f6f9d6f8798c4d31bc13",
-				"dweb:/ipfs/QmWoHoHwufgURzdN61fSx8tEjiso6t3s2oszcWuHXGAGQH"
+				"bzz-raw://876b2381630472c79755c8c45692963d335e0ebe6dc757acf2c1bde02ab760e7",
+				"dweb:/ipfs/QmXqDEELz4MHorQqiTrp96nAkVHZGNNthucd3jaLuP4Yik"
 			]
 		}
 	},
